@@ -1,0 +1,18 @@
+# Notice
+
+This project includes FatFs files under the FatFs license. See `fatfs/LICENSE.txt`.
+
+The project-local source code is intended to be maintained independently. Avoid importing source files or substantial function-level implementations from copyleft projects unless the whole project license is intentionally changed to a compatible copyleft license.
+
+Recommended references for future changes:
+
+- Public hardware documentation.
+- Public file-format documentation.
+- Independently collected hardware traces and test logs.
+- Small factual constants required by hardware behavior or file-format fields.
+
+Avoid adding comments, function names, or file names that imply code was copied from another implementation.
+
+## Comment provenance note
+
+Comments marked as based on public documentation refer to 3dbrew and GBATEK pages for 3DS gamecards, AES registers, NCSD, NCCH, ExeFS and RomFS. Comments that mention retail-hardware validation identify behavior that was confirmed experimentally because the public documentation does not fully specify every register write ordering or timing margin.
